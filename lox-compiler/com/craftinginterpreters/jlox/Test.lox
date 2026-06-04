@@ -1,0 +1,6 @@
+var a = 2 / 3;
+
+for(var i = 0; i < 2026; i = i+1){
+
+    print a + i;
+}
